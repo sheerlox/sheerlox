@@ -49,9 +49,9 @@
 
 #### ⭐ Recent stars
 
-- [ProtonDriveApps/sdk](https://github.com/ProtonDriveApps/sdk) (2 days ago)
-- [kornelski/cargo-deb](https://github.com/kornelski/cargo-deb) - Make Debian packages directly from Rust/Cargo projects (5 days ago)
-- [beeender/glrnvim](https://github.com/beeender/glrnvim) - glrnvim wraps nvim with your favourite terminal into a standalone, non-fancy but daily-usable neovim GUI. (5 days ago)
+- [ProtonDriveApps/sdk](https://github.com/ProtonDriveApps/sdk) (3 days ago)
+- [kornelski/cargo-deb](https://github.com/kornelski/cargo-deb) - Make Debian packages directly from Rust/Cargo projects (6 days ago)
+- [beeender/glrnvim](https://github.com/beeender/glrnvim) - glrnvim wraps nvim with your favourite terminal into a standalone, non-fancy but daily-usable neovim GUI. (6 days ago)
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent. (3 weeks ago)
 - [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) - In-depth tutorials on LLMs, RAGs and real-world AI agent applications. (1 month ago)
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you (1 month ago)
