@@ -49,7 +49,7 @@
 
 #### ⭐ Recent stars
 
-- [ProtonDriveApps/sdk](https://github.com/ProtonDriveApps/sdk) (1 week ago)
+- [ProtonDriveApps/sdk](https://github.com/ProtonDriveApps/sdk) (2 weeks ago)
 - [kornelski/cargo-deb](https://github.com/kornelski/cargo-deb) - Make Debian packages directly from Rust/Cargo projects (2 weeks ago)
 - [beeender/glrnvim](https://github.com/beeender/glrnvim) - glrnvim wraps nvim with your favourite terminal into a standalone, non-fancy but daily-usable neovim GUI. (2 weeks ago)
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent. (1 month ago)
